@@ -1,0 +1,8 @@
+target/
+out/
+*.class
+*.war
+*.jar
+
+.vscode/
+*.log
