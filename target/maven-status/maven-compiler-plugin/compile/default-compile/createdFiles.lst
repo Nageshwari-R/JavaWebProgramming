@@ -1,0 +1,13 @@
+app\LoginServlet.class
+service\UserStore.class
+app\Main.class
+exception\AuthenticationValidator.class
+app\LogoutServlet.class
+app\AuthApplicationListener.class
+service\UserStore$Account.class
+service\UserOperations.class
+app\RegistrationServlet.class
+app\DashboardServlet.class
+service\UserStore$StoredAccount.class
+exception\ValidationException.class
+model\User.class

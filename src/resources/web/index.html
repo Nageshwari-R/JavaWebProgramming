@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TravelAuth</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">TravelAuth</div>
+      <nav>
+        <a href="#offers">Offers</a>
+        <a href="#booking">Book</a>
+        <a href="#about">About</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Smart travel planning</p>
+          <h1>Discover your next unforgettable journey.</h1>
+          <p>
+            Explore curated trips, plan your getaway, and manage bookings in one
+            simple dashboard.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="#offers">Explore trips</a>
+            <a class="secondary-btn" href="#booking">Book now</a>
+            <a class="secondary-btn" href="login">Login</a>
+            <a class="primary-btn" href="register">Create account</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <p>Popular route</p>
+          <h2>Rome, Italy</h2>
+          <div class="card-meta">
+            <span>5 days</span>
+            <span>From $1,240</span>
+          </div>
+          <div class="rating">★★★★★ 4.9</div>
+        </div>
+      </section>
+
+      <section id="offers" class="offers">
+        <div class="section-title">
+          <p class="eyebrow">Featured journeys</p>
+          <h2>Popular destinations</h2>
+        </div>
+
+        <div id="trip-list" class="trip-list"></div>
+      </section>
+
+      <section id="booking" class="booking">
+        <div class="booking-panel">
+          <div class="section-title left">
+            <p class="eyebrow">Quick booking</p>
+            <h2>Create your trip</h2>
+          </div>
+
+          <form id="booking-form">
+            <div class="field-row">
+              <label>
+                Full name
+                <input type="text" id="name" name="name" placeholder="John Doe" required />
+              </label>
+              <label>
+                Email
+                <input type="email" id="email" name="email" placeholder="john@email.com" required />
+              </label>
+            </div>
+
+            <div class="field-row">
+              <label>
+                Destination
+                <select id="destination" name="destination" required>
+                  <option value="">Select a trip</option>
+                </select>
+              </label>
+              <label>
+                Travelers
+                <input type="number" id="travelers" name="travelers" min="1" max="10" value="2" required />
+              </label>
+            </div>
+
+            <button type="submit" class="primary-btn full-width">Submit booking</button>
+          </form>
+
+          <p id="booking-message" class="booking-message" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="about" class="footer">
+      <p>TravelAuth © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

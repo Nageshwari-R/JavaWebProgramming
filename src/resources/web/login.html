@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TravelAuth | Login</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="auth-shell">
+      <div class="auth-card">
+        <div class="auth-header">
+          <p class="eyebrow">Welcome back</p>
+          <h1>Login to your account</h1>
+          <p>Manage your travel plans and bookings</p>
+        </div>
+
+        <form id="login-form" class="auth-form" novalidate>
+          <label>
+            Email address
+            <input id="login-email" type="email" name="email" placeholder="you@example.com"
+             required pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}" />
+          </label>
+
+          <label>
+            Password
+            <input id="login-password" type="password" name="password" placeholder="Enter your password" required minlength="6" />
+          </label>
+
+          <div class="auth-extra">
+            <label class="remember-me">
+              <input type="checkbox" />
+              <span>Remember me</span>
+            </label>
+            <a href="#" id="forgot-password-link">Forgot password?</a>
+          </div>
+
+          <button type="submit" class="primary-btn full-width">Login</button>
+        </form>
+
+        <div id="recovery-box" class="recovery-box hidden">
+          <h3>Reset password</h3>
+          <p>Enter your email to receive a password reset option.</p>
+          <form id="recovery-form" class="auth-form">
+            <label>
+              Email address
+              <input id="recovery-email" type="email" placeholder="you@example.com" required />
+            </label>
+            <button type="submit" class="secondary-btn full-width">Send reset link</button>
+          </form>
+        </div>
+
+        <p id="login-message" class="form-message" aria-live="polite"></p>
+
+        <p class="auth-link-row">
+          Don’t have an account?
+          <a class="auth-link" href="signup.html">Create one</a>
+        </p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

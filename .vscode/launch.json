@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run Phase 1 Main",
+            "request": "launch",
+            "mainClass": "app.Main",
+            "preLaunchTask": "Compile Java project"
+        }
+    ]
+}

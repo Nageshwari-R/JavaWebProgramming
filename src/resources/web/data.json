@@ -1,0 +1,51 @@
+{"users":
+[{"name":"Anna Silva",
+"email":"anna@example.com",
+"password":"anna123"},
+
+{"name":"anuska",
+"email":"anuska@gmail.com",
+"password":"anuska123"},
+
+{"name":"Test User",
+"email":"testuser@gmail.com",
+"password":"test123"},
+
+{"name":"Admin User",
+"email":"admin@gmail.com",
+"password":"travel123"}],
+
+"trips": [
+    {
+      "name": "Bali Escape",
+      "location": "Indonesia",
+      "duration": "5 days",
+      "price": 899,
+      "tag": "Beach",
+      "emoji": "🏝️"
+    },
+    {
+      "name": "Paris City Break",
+      "location": "France",
+      "duration": "4 days",
+      "price": 1090,
+      "tag": "Culture",
+      "emoji": "🗼"
+    },
+    {
+      "name": "Swiss Adventure",
+      "location": "Switzerland",
+      "duration": "6 days",
+      "price": 1320,
+      "tag": "Mountains",
+      "emoji": "🏔️"
+    },
+    {
+      "name": "Dubai Weekend",
+      "location": "UAE",
+      "duration": "3 days",
+      "price": 760,
+      "tag": "Luxury",
+      "emoji": "🌆"
+    }
+  ]}

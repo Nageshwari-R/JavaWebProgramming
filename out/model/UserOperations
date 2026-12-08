@@ -1,0 +1,13 @@
+public interface UserOperations {
+
+    String getUsername();
+
+    String getPassword();
+
+    void register(String username, String password)
+            throws ValidationException;
+
+    boolean authenticate(String username, String password)
+            throws ValidationException;
+
+    void displayUserDetails();

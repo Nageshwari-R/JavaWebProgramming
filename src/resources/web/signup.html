@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TravelAuth | Create Account</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="auth-shell">
+      <div class="auth-card">
+        <div class="auth-header">
+          <p class="eyebrow">Start your trip</p>
+          <h1>Create an account</h1>
+          <p>Sign up to book and track your next getaway</p>
+        </div>
+
+        <form id="signup-form" class="auth-form" novalidate>
+          <label>
+            Full name
+            <input id="signup-name" type="text" name="name" placeholder="John Doe" required />
+          </label>
+
+          <label>
+            Email address
+            <input id="signup-email" type="email" name="email" placeholder="you@example.com" required pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}" />
+          </label>
+
+          <label>
+            Password
+            <input id="signup-password" type="password" name="password" placeholder="Create a password" required minlength="6" />
+          </label>
+
+          <label>
+            Confirm password
+            <input id="signup-confirm-password" type="password" name="confirmPassword" placeholder="Re-enter your password" required minlength="6" />
+          </label>
+
+          <button type="submit" class="primary-btn full-width">Create account</button>
+        </form>
+
+        <p id="signup-message" class="form-message" aria-live="polite"></p>
+
+        <p class="auth-link-row">
+          Already have an account?
+          <a class="auth-link" href="login.html">Login</a>
+        </p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
